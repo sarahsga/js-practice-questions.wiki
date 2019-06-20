@@ -38,7 +38,8 @@ else {
 
 ```
 
-**NOTE: ** Else does not have a condition
+**NOTE:** Else does not have a condition
+
 -----
 ## if / else if / else Statement
 ```
