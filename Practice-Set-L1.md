@@ -22,15 +22,15 @@
 
 ----
 
-**7. ** Write a program that prints the [cubes](https://www.mathsisfun.com/numbers/cube-root.html) of numbers from 1 to 100.
+**7.** Write a program that prints the [cubes](https://www.mathsisfun.com/numbers/cube-root.html) of numbers from 1 to 100.
 
 ----
 
-**8. ** Write a program that prints all [EVEN numbers](https://www.mathsisfun.com/numbers/even-odd.html) between 1 and 99.
+**8.** Write a program that prints all [EVEN numbers](https://www.mathsisfun.com/numbers/even-odd.html) between 1 and 99.
 
 ----
 
-**9. ** Write a program that **counts** how many [EVEN numbers](https://www.mathsisfun.com/numbers/even-odd.html) there are between 7 and 82 and then prints the count.
+**9.** Write a program that **counts** how many [EVEN numbers](https://www.mathsisfun.com/numbers/even-odd.html) there are between 7 and 82 and then prints the count.
 
 ----
 
