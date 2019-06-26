@@ -4,5 +4,5 @@
       * [Practice Set O3](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-O3)
   * [Decisions](https://github.com/sarahsga/js-practice-questions/wiki/Decisions)
       * [Practice Set D1](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-D1)
-      * [Practice Set D2](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-D2)
-      * [Practice Set D3](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-D3)
+  * [Loops](https://github.com/sarahsga/js-practice-questions/wiki/Loops)
+      * [Practice Set L1](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-L1)
