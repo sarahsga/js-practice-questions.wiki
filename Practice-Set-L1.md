@@ -40,6 +40,6 @@
 
 ---
 
-**11. ** Write a program that can print the [multiplication table](https://www.mathsisfun.com/tables.html) of any number.
+**11.** Write a program that can print the [multiplication table](https://www.mathsisfun.com/tables.html) of any number.
 
 ---
