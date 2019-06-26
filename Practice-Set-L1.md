@@ -35,6 +35,7 @@
 ----
 
 **10.** Do questions 1 - 9, but take user input for minimum and maximum number
+
 (Hint: Make two input elements for `numb1` and `numb2`. If you are doing question # 2, it will become "Write a program that prints numbers from `numb1` to `numb2`.
 
 ---
