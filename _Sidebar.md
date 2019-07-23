@@ -9,3 +9,4 @@
 
   * Practice Week
       * [Practice Set # PW1](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-PW1)
+      * [Practice Set # PW2](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-PW2)
