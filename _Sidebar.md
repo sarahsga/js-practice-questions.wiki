@@ -8,4 +8,4 @@
       * [Practice Set L1](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-L1)
 
   * Practice Week
-      * [Practice Set # PW1](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-PW1)
+      * [Practice Set # PW1](https://github.com/sarahsga/js-practice-questions/wiki/Practice-Set-%23-PW1)
